@@ -1,0 +1,18 @@
+SENTIMENTAL MUSICAL PUNCA - SITIO WEB
+
+Archivos:
+- index.html: página principal.
+- styles.css: diseño y estilos.
+
+Para ver la página:
+1. Extrae este ZIP.
+2. Abre la carpeta.
+3. Haz doble clic en index.html.
+
+Para publicarla gratis:
+1. Crea una cuenta en https://github.com/
+2. Crea un repositorio público y sube index.html y styles.css.
+3. En Settings > Pages, selecciona Deploy from a branch, rama main y carpeta / (root).
+4. Guarda y espera el enlace público.
+
+El botón de WhatsApp está configurado con el número 979263828.
